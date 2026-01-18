@@ -1,0 +1,9 @@
+[package]
+name = "repro-coldstart"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Same versions as mise uses
+indicatif = { version = "0.18", features = ["improved_unicode"] }
+console = "0.15"
